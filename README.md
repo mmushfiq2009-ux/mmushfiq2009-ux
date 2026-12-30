@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:1B2A4A,100:F59E0B&height=220&section=header&text=Muhammad%20Mushfiqur%20Rahman&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Building%20with%20AI%20%7C%20Dhaka%2C%20Bangladesh&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:1B2A4A,100:F59E0B&height=220&section=header&text=Muhammad%20Mushfiqur%20Rahman&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Student%20%7C%20Building%20with%20AI%20tools%20%26%20agents%20%7C%20Dhaka%2C%20Bangladesh&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://readme-typing-svg.demolab.com">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2600&pause=900&color=F59E0B&center=true&vCenter=true&width=780&lines=Building+Nightmine%2C+one+shipped+piece+a+day;97+verified+credentials+in+AI+%26+cloud;Daily+commits.+Consistency+over+intensity.;Turning+ideas+into+working+products" alt="Typing SVG"/>
@@ -12,12 +12,14 @@
 
 ## 👋 About me
 
-I'm a developer based in **Dhaka, Bangladesh**, focused on building real, working products with modern web tools and AI. I learn by shipping: instead of only studying, I build something every day, test it, and put it live.
+I'm a student based in **Dhaka, Bangladesh**. My skill is **working with AI**: I direct AI tools and a team of eight specialised AI agents to design, build and test real products, and I ship something every day.
+
+**Honest about how I work:** I'm not a traditional coder. I plan the product, write the briefs and prompts, choose the tools, review the output, test what ships and decide what happens next. The agents write most of the code. That workflow — directing AI well — is the skill I'm building, and this profile documents it.
 
 - 🎮 Currently building **Nightmine**, a browser-based 2D sandbox game — one tested, deployed piece **every day** since November 2026
 - 🤖 I design and run **multi-agent AI workflows**, including an 8-agent team powered by a locally hosted open model
 - 🎓 **97 verified credentials** across Google Cloud, Anthropic, IBM, Meta and others — with a new Google badge earned daily (daily streak since 11 November 2026)
-- 🛠️ Comfortable taking a project end to end: idea → build → test → deploy → iterate
+- 🛠️ I take projects end to end with AI: idea → brief → agents build → I review & test → deploy → iterate
 - 🌱 Always exploring free, open tools first — if it can be built well at $0, that's the route I take
 
 ---
@@ -58,7 +60,11 @@ A grant-writing assistant for Canadian colleges, being moved from a no-code plat
 
 ---
 
-## 🧰 Tech stack
+## 🧰 AI tools & workflow
+
+**My skills:** AI tools · prompt engineering · multi-agent orchestration · product direction · reviewing & testing AI output · locally hosted LLMs
+
+The stack below is what my agents and I build with — I direct it, they write most of the code.
 
 <div align="center">
 
@@ -76,10 +82,7 @@ A grant-writing assistant for Canadian colleges, being moved from a no-code plat
 
 </div>
 
-**Languages & core:** JavaScript · TypeScript · HTML5 · CSS3
-**Frontend & backend:** React · Node.js · Supabase (Postgres, Auth, Realtime)
-**DevOps & tools:** Vercel · GitHub Actions · automated browser testing
-**AI:** multi-agent orchestration · prompt engineering · locally hosted LLMs
+**Built with (by my agents, under my direction):** JavaScript · TypeScript · React · Node.js · Supabase · Vercel · GitHub Actions
 
 ---
 
