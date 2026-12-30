@@ -27,7 +27,7 @@ I'm a student based in **Dhaka, Bangladesh**. My skill is **working with AI**: I
 ## 🚀 Featured work
 
 ### 🎮 Nightmine — [play it live](https://nightmine.vercel.app)
-A Terraria-like 2D sandbox game for the web, built in vanilla JavaScript with no build step.
+A Terraria-like 2D sandbox game for the web. My agents built it in vanilla JavaScript with no build step, under my direction — I brief, review and test every daily piece.
 - ⛏️ Procedural world generation with shareable seeds and versioned generators, so old worlds never break
 - 🗡️ Full progression systems: tools, swords, armor and crafting tiers (Wooden → Diamond)
 - 🏆 Daily World Challenge with seeded worlds, score targets, streaks and shareable results
@@ -35,7 +35,13 @@ A Terraria-like 2D sandbox game for the web, built in vanilla JavaScript with no
 - ✅ Every daily piece ships with automated smoke tests and browser tests before deploy
 
 ### 🤖 AI agent team
-An 8-agent team (orchestrator + specialists for design, code, QA, docs and release) running on a locally hosted open model — used for real development work, not demos.
+An 8-agent team (orchestrator + specialists for design, code, QA, docs and release) that I'm building and wiring up on a locally hosted open model, so it can support real development work without token costs. Honest status: the local setup is proven for dispatch, and I'm still bringing the full roster into daily production use.
+
+### 🏗️ CivilianPro
+A civil-engineering learning platform with interactive simulations, XP and levels, and Supabase accounts. Private project, built with AI tools under my direction.
+
+### 🧭 PathAI
+An AI business-plan generator: describe yourself, your skills and what you want to earn, and get a personalised plan with ideas, budget and a 30-day roadmap. Private project.
 
 ### 📄 GrantMatch Pro *(in migration)*
 A grant-writing assistant for Canadian colleges, being moved from a no-code platform to a self-hosted stack.
@@ -101,6 +107,7 @@ The stack below is what my agents and I build with — I direct it, they write m
 
 - 🎮 Play my game: [nightmine.vercel.app](https://nightmine.vercel.app)
 - 💻 GitHub: [@mmushfiq2009-ux](https://github.com/mmushfiq2009-ux)
+- 💼 LinkedIn: [Muhammad Rahman](https://www.linkedin.com/in/muhammad-rahman-327597459)
 - 📍 Dhaka, Bangladesh
 
 <div align="center">
