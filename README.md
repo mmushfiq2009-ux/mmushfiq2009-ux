@@ -107,7 +107,7 @@ The stack below is what my agents and I build with — I direct it, they write m
 
 - 🎮 Play my game: [nightmine.vercel.app](https://nightmine.vercel.app)
 - 💻 GitHub: [@mmushfiq2009-ux](https://github.com/mmushfiq2009-ux)
-- 💼 LinkedIn: [Muhammad Rahman](https://www.linkedin.com/in/muhammad-rahman-327597459)
+- 💼 LinkedIn: [Muhammad Rahman](https://www.linkedin.com/in/muhammad-r-327597459)
 - 📍 Dhaka, Bangladesh
 
 <div align="center">
